@@ -1,151 +1,104 @@
-<div align="center">
+<!--
+  Every image on this page is an SVG drawn by scripts/build.py, in a light and a dark version.
+  To change a fact, edit the CONTENT block in that file and run:
+    pip install fonttools brotli uharfbuzz
+    python scripts/build.py
+-->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:1a1a2e&height=200&section=header&text=Julio%20Cesar%20Zampieri&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Software%20Engineer%20%7C%20System%20Integration%20%7C%20Cloud&descAlignY=56&descSize=16" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Julio Zampieri. I write the back-end behind delivery orders, debt renegotiation, telecom carriers and payroll. C#/.NET and Java, microservices and AWS. Back-end Software Engineer, now at Amdocs, São Paulo, Brazil.">
+</picture>
 
-<a href="https://www.linkedin.com/in/julio-cesar-zampieri-3257b6267/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://zampieridev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="mailto:contact.zampieri@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<img src="https://komarev.com/ghpvc/?username=jzampieri&style=for-the-badge&color=0077B5&label=PROFILE+VIEWS"/>
+<p>
+<a href="mailto:contact.zampieri@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-email-dark.svg"><img src="assets/pill-email-light.svg" height="40" alt="Email me"></picture></a>&nbsp;
+<a href="https://www.linkedin.com/in/julio-cesar-zampieri-3257b6267/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-linkedin-dark.svg"><img src="assets/pill-linkedin-light.svg" height="40" alt="LinkedIn"></picture></a>&nbsp;
+<a href="https://zampieridev.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-portfolio-dark.svg"><img src="assets/pill-portfolio-light.svg" height="40" alt="Portfolio"></picture></a>&nbsp;
+<a href="https://zampieridev.vercel.app/curriculum.zampieri.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-resume-dark.svg"><img src="assets/pill-resume-light.svg" height="40" alt="Résumé (PDF)"></picture></a>
+</p>
 
-<br/><br/>
+<br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0077B5&center=true&vCenter=true&width=650&lines=Backend+Architecture+%26+System+Resilience;Enterprise+Integrations+%40+Amdocs+%7C+CALA+Region;Clean+Architecture+%7C+DDD+%7C+Distributed+Systems;Turning+technical+complexity+into+business+value" alt="Typing SVG"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <img src="assets/about-light.svg" width="100%" alt="I started on the back-end of a payroll system, where one wrong cent is already a problem. Then came debt, delivery and telecom. The domain changed, the rule did not: the data arrives whole on the other side.">
+</picture>
 
-</div>
+<br><br>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/reach-dark.svg">
+  <img src="assets/reach-light.svg" width="100%" alt="How far the data travels: a world map with data leaving São Paulo, my base, for Santiago and Santo Domingo (Amdocs, telecom carriers in Chile and the Dominican Republic) and for Beijing (Keeta and Meituan's team in China).">
+</picture>
 
-### 👨‍💻 About Me
+<br><br>
 
-I'm a **Software Engineer** focused on **Backend Architecture**, **System Resilience**, and **Business Impact**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
+  <img src="assets/results-light.svg" width="100%" alt="What could be measured. Rede Decisão, debt: default rate down from 8% to 3.6% with flexible payment rules on a debt negotiation platform. Keeta, delivery: 100% connection stability on OpenDelivery REST/SOAP integrations after the move to microservices. Keeta, delivery: technical onboarding time down 27% with standardised data flows and API docs.">
+</picture>
 
-Currently I work as a **Software Engineer at Amdocs**, engineering high-availability solutions for the **telecom sector across the CALA region** (Dominican Republic & Chile), building scalable **Java** backend services and cross-border system integrations in a multicultural, English-first environment.
+<br><br>
 
-Previously, I served as the **Technical Integration Manager (TIM) for OpenDelivery Brazil at Keeta (Meituan)**, leading complex enterprise integrations for one of the world's largest delivery platforms — bridging local partners with global stakeholders.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
+  <img src="assets/work-light.svg" width="100%" alt="Four companies, four domains, newest first. Amdocs, Software Engineer, current role, telecom: core engineering on critical carrier systems in Chile and the Dominican Republic. Keeta, Senior API Integration Analyst, delivery: Technical Integration Manager for OpenDelivery during Keeta's (Meituan) launch in Brazil. Rede Decisão, Software Engineer, debt negotiation: the debt negotiation platform and the system that centralised every unit in the network. CG Contadores, Junior Software Engineer, payroll: a workforce ERP handling sensitive HR and payroll data.">
+</picture>
 
-My engineering philosophy centers on **Clean Architecture**, **Domain-Driven Design (DDD)**, and building systems that solve real-world problems. I combine deep backend knowledge in **Java**, **C# (.NET)** and **Cloud (AWS)** with strategic communication skills (**English C1**).
+<details>
+<summary>&nbsp;What I did at each company</summary>
 
----
+<br>
 
-### 🏆 Business Impact & Achievements
+**Amdocs** · Software Engineer · current<br>
+Telecom. Core engineering for the CALA region, on critical carrier systems in the Dominican Republic and Chile.
+- Back-end services and integrations in Java with enterprise-grade design patterns.
+- Data modelling with Data Vault, so every change is traceable without losing history.
+- Deployment and orchestration of cloud-native apps on Red Hat OpenShift.
 
-> Engineering is not about code — it's about the outcomes the code produces.
+**Keeta (Meituan)** · Senior API Integration Analyst<br>
+Delivery. Technical Integration Manager for OpenDelivery Brazil during the Keeta launch in the country.
+- Connected local partners to the global team, negotiating in English with stakeholders in China.
+- Standardised data flows and API docs: 27% less technical onboarding time.
+- Debugged REST/SOAP integrations in C#/.NET on AWS, reaching 100% connection stability.
 
-- 🔗 **Keeta (Meituan)** — Achieved **99.99% stability** in active connections by optimizing debugging and troubleshooting for complex **REST/SOAP** integrations.
-- ⚡ **Keeta (Meituan)** — Reduced partner technical onboarding time by **27%** through standardization of data flows and API documentation.
-- 💰 **Rede Decisão** — Engineered a debt negotiation platform that cut the default rate (*inadimplência*) from **8% to 3.6%**, directly improving revenue.
-- 🌎 **Amdocs** — Driving technical modernization and cross-border integrations for enterprise telecom clients across **LATAM & Caribbean**.
+**Rede Decisão** · Software Engineer<br>
+Education and collections. The debt negotiation platform and the system that centralised every unit in the network.
+- Flexible payment parameterisation cut the default rate from 8% to 3.6%.
+- Full cycle in Laravel and Vue.js, with extra care on transaction security.
+- Python automation and per-subject AI agents for the teaching tools.
 
----
+**CG Contadores** · Junior Software Engineer<br>
+Accounting. A workforce ERP handling sensitive HR and payroll data.
+- Full cycle in Python (Django) and React under strict security standards.
+- PostgreSQL query tuning to unblock the financial reports.
+- Automated CI/CD instead of manual deploys, plus mobile interfaces in React Native.
 
-### 🛠 Tech Stack & Architecture
+</details>
 
-<div align="center">
+<br>
 
-**Languages**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
+  <img src="assets/toolbox-light.svg" width="100%" alt="Where each tool has run. CG Contadores: Python, Django, React, PostgreSQL, CI/CD, C#/.NET, React Native. Rede Decisão: Laravel, Vue.js, Python, MySQL, Docker, AWS, AI agents. Keeta: C#/.NET, AWS, REST, SOAP, OpenDelivery, microservices. Amdocs: Java, Data Vault, OpenShift, Scrum. Outside work, in study: Node.js, NestJS, TypeScript, Kafka, SQL Server, n8n, Flask.">
+</picture>
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+<br><br>
 
-**Backend & Frameworks**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg">
+  <img src="assets/education-light.svg" width="100%" alt="Education and languages. Bachelor of Software Engineering, FIAP, graduated. Português, native. English, C1: negotiated integrations in English with Meituan's team in China. Ten certifications: .NET Development, C#: building your first application, Big Data, Data Driven Decision, Data Visualization and Python (FIAP); Generative AI Fundamentals (Universia); Python for Data Science, Django: templates and best practices, and C Language (Alura).">
+</picture>
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+<br><br>
 
-**Cloud & DevOps**
+<a href="mailto:contact.zampieri@gmail.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
+  <img src="assets/contact-light.svg" width="100%" alt="Got a hard integration? Tell me about it at contact.zampieri@gmail.com. I reply in Portuguese or English. LinkedIn: julio-cesar-zampieri. Portfolio: zampieridev.vercel.app. Based in São Paulo, Brazil.">
+</picture>
+</a>
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![OpenShift](https://img.shields.io/badge/Red_Hat_OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+<br><br>
 
-**Data & Messaging**
-
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-
-**Observability & Quality**
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
-
-</div>
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-
-<div align="center"> <img height="180em" src="https://github-stats-extended.vercel.app/api?username=jzampieri&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=0077B5&icon_color=0077B5"/> <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jzampieri&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=0077B5"/> </div>
-
-</div>
-
----
-
-### 🚀 Featured Project
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 💸 Nexus Finance
-A personal finance platform built for clarity and control — architected with a **Go** backend, a reactive **React + Vite** frontend, and **Supabase** for auth & data. Features PDF report exports, installment forecasting, and automated build pipelines with **GitHub Actions** (Railway + Vercel).
-
-`Go` · `Vue.js` · `Vite` · `Supabase` · `CI/CD`
-
-<a href='https://nexus-finance-web-seven.vercel.app/login'>Try Nexus Finance Now<a/>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="./img/Captura de tela 2026-07-27 182142.png"/>
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-### 🔭 Current Focus & Roadmap 2026
-
-<img align="right" width="300" src="https://raw.githubusercontent.com/github/explore/main/topics/ai/ai.png" style="max-width:100%;"/>
-
-- 🤖 **AI Engineering** — Building LLM-powered agents with **LangChain / LangGraph** and **RAG** pipelines.
-- ☕ **Enterprise Java** — Deepening the **Spring Boot** ecosystem & cloud-native patterns on **Red Hat OpenShift**.
-- 🧩 **Solution Architecture** — **CQRS** with **MediatR**, Event Sourcing, and resilience patterns (Circuit Breaker, Retry, Fallback).
-- 🏗️ **Infrastructure as Code** — **Terraform** / Bicep for reproducible, scalable environments.
-
-<br clear="right"/>
-
----
-
-<div align="center">
-
-### 🎓 Bachelor of Software Engineering @ FIAP — *Graduating Dec 2026*
-
-<br/>
-
-<i>"Code is a liability, value is an asset."</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:0077B5&height=120&section=footer" width="100%"/>
-
-</div>
+<!-- <sub>Every image on this page is drawn by <a href="scripts/build.py"><code>scripts/build.py</code></a>: Geist type, CSS motion, a light and a dark version.</sub> -->
